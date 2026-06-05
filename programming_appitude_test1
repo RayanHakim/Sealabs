@@ -1,0 +1,29 @@
+# Soal Logika Perulangan (Pseudocode Assessment)
+
+## Pseudocode Asli:
+set count = 0
+set step = 0
+repeat for each step from 1,2,3,4,5,6,7,8
+    if step >= 3 and step < 6 then
+        count = count + 1  
+    end if
+end repeat
+print count
+
+## Pilihan Jawaban:
+a. loop exactly 8 times
+b. count increment only when step is 4 dan 5
+c. the condition is also true when step is 7
+d. the final value of count is 4
+
+## Jawaban yang Benar:
+a. loop exactly 8 times
+
+## Penjelasan Logika:
+1. Pilihan (a) BENAR karena perintah `repeat for each step from 1,2,3,4,5,6,7,8` 
+   menjalankan perulangan sebanyak tepat 8 kali (dari angka 1 sampai 8).
+2. Pilihan (b) SALAH karena kondisi `step >= 3` mengikutsertakan angka 3. 
+   Jadi nilai `count` akan bertambah saat step bernilai 3, 4, dan 5.
+3. Pilihan (c) SALAH karena angka 7 tidak memenuhi syarat `step < 6`.
+4. Pilihan (d) SALAH karena kondisi terpenuhi sebanyak 3 kali (saat step = 3, 4, 5), 
+   sehingga nilai akhir dari `count` adalah 3, bukan 4.

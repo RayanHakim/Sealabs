@@ -1,0 +1,9 @@
+set sum = 0
+set step = 0
+repeat for each step from 1,2,3,4,5
+    if step > 2 then
+        set sum = sum + step
+    end if
+end repeat
+print sum
+ Analisis Jalannya Logika:Perulangan berjalan dari step = 1 sampai 5 (Total 5 kali loop).Kondisi yang diminta adalah step > 2. Jadi, angka yang memenuhi hanya 3, 4, dan 5.Proses Hitung:Saat step = 3 $\rightarrow$ sum = 0 + 3 = 3Saat step = 4 $\rightarrow$ sum = 3 + 4 = 7Saat step = 5 $\rightarrow$ sum = 7 + 5 = 12Hasil Akhir print sum: 12📋 Kemungkinan Pilihan Jawaban yang Sering Keluar:a. The loop runs exactly 5 times (Benar, karena melakukan perulangan dari angka 1-5).b. The condition step > 2 is true for 3 times (Benar, terpenuhi saat step bernilai 3, 4, dan 5).c. The final value of sum is 12 (Benar, jika operasinya adalah penjumlahan).d. The condition is true when step is 2 (Salah, karena 2 tidak lebih besar dari 2).
